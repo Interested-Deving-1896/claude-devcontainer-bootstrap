@@ -1,173 +1,75 @@
-# Claude DevContainer Bootstrap
+[update-readmes]   Mode: rewrite — migrating to template structure...
+# claude-devcontainer-bootstrap
 
-Quickly set up Claude Code projects with devcontainer support. Works for new and existing projects with interactive configuration.
+[![Built with Ona](https://ona.com/build-with-ona.svg)](https://app.ona.com/#https://github.com/Interested-Deving-1896/claude-devcontainer-bootstrap)
 
-## 🚀 Quick Start
+<!-- AI:start:what-it-does -->
+_Description pending._
+<!-- AI:end:what-it-does -->
 
-### New Project (Interactive)
+## Architecture
 
-```bash
-./create.sh my-project
-```
+<!-- AI:start:architecture -->
+_Architecture documentation pending._
+<!-- AI:end:architecture -->
 
-Answer a few prompts about which MCP servers you want, and you're done!
+## Install
 
-### Existing Project
-
-```bash
-cd your-existing-project
-/path/to/create.sh .
-```
-
-Adds `.devcontainer/` to your project without touching your source files.
-
-### Team Setup (Config File)
+<!-- Add installation instructions here. This section is yours — the AI will not modify it. -->
 
 ```bash
-# Create once, share with team
-cat > team-config.json << 'EOF'
-{
-  "taskmaster": false,
-  "superclaude": {
-    "core": true,
-    "ui": true,
-    "codeOps": false
-  }
-}
-EOF
-
-# Everyone uses the same config
-./create.sh my-project --config team-config.json
+git clone https://github.com/Interested-Deving-1896/claude-devcontainer-bootstrap.git
+cd claude-devcontainer-bootstrap
 ```
 
-## 📦 What You Get
+## Usage
 
-**Self-contained setup** in `.devcontainer/` folder:
-- DevContainer configuration
-- MCP server setup (Claude Code tools)
-- Corporate certificate support
-- Network security (firewall rules)
-- Setup documentation
+<!-- Add usage examples here. This section is yours — the AI will not modify it. -->
 
-**No mess** - your source files stay clean!
+## Configuration
 
-## ⚙️ Configuration Options
+<!-- Document configuration options here. This section is yours — the AI will not modify it. -->
 
-### Interactive Mode (Default)
+## CI
 
-Run `./create.sh my-project` and choose:
-- **SuperClaude Core**: Documentation and reasoning tools
-- **SuperClaude UI**: Component generation and testing
-- **SuperClaude CodeOps**: Code transformation and analysis
-- **TaskMaster**: Task automation (optional)
+<!-- AI:start:ci -->
+_CI documentation pending._
+<!-- AI:end:ci -->
 
-### Config File Mode
+## Mirror chain
 
-Use `--config` flag with a JSON file:
+<!-- AI:start:mirror-chain -->
+This repo is maintained in [`Interested-Deving-1896/claude-devcontainer-bootstrap`](https://github.com/Interested-Deving-1896/claude-devcontainer-bootstrap) and mirrored through:
 
-```json
-{
-  "taskmaster": false,
-  "superclaude": {
-    "core": true,
-    "ui": false,
-    "codeOps": true
-  }
-}
+```
+Interested-Deving-1896/claude-devcontainer-bootstrap  ──►  OpenOS-Project-OSP/claude-devcontainer-bootstrap  ──►  OpenOS-Project-Ecosystem-OOC/claude-devcontainer-bootstrap
 ```
 
-Perfect for:
-- Team consistency
-- CI/CD automation
-- Sharing configurations
+Changes flow downstream automatically via the hourly mirror chain in
+[`fork-sync-all`](https://github.com/Interested-Deving-1896/fork-sync-all).
+Direct commits to OSP or OOC are detected and opened as PRs back to `Interested-Deving-1896`.
+<!-- AI:end:mirror-chain -->
 
-## 🎯 Common Use Cases
+## Contributors
 
-### Backend Developer
-```bash
-./create.sh api-service
-# Select: Core + CodeOps
-# Skip: UI
-```
+<!-- AI:start:contributors -->
+_Contributors pending._
+<!-- AI:end:contributors -->
 
-### Frontend Developer
-```bash
-./create.sh react-app
-# Select: Core + UI
-# Skip: CodeOps
-```
+## Origins
 
-### Existing React Project
-```bash
-cd my-react-app
-/path/to/create.sh .
-# Select: Core + UI
-```
+<!-- AI:start:origins -->
+_Original project — no upstream fork._
+<!-- AI:end:origins -->
 
-## 🔧 Requirements
+## Resources
 
-- Docker
-- VS Code with Dev Containers extension
-- Git and jq
+<!-- AI:start:resources -->
+_No additional resource files found._
+<!-- AI:end:resources -->
 
-**Optional:**
-- Corporate SSL certificate (for corporate networks)
+## License
 
-## 📋 After Setup
-
-1. Open project in VS Code: `code my-project`
-2. Click "Reopen in Container" when prompted
-3. Wait for container to build (first time only)
-4. Claude Code is ready to use!
-
-See `.devcontainer/docs/claude-setup-prompts.md` in your project for detailed setup.
-
-## 🛠️ Features
-
-### For Everyone
-- ✅ Interactive setup - no config files needed
-- ✅ Works with existing projects
-- ✅ Self-contained - everything in `.devcontainer/`
-- ✅ VS Code extensions included
-
-### For Teams
-- ✅ Share config files in version control
-- ✅ Consistent setups across team
-- ✅ Editable after generation
-
-### For Corporate Environments
-- ✅ Corporate SSL certificate support
-- ✅ Network firewall controls
-- ✅ Security by default
-
-## 🆘 Common Issues
-
-**MCP servers not working?**
-- Restart Claude Code session after container starts
-- Check `.mcp.json` was generated
-
-**Corporate network issues?**
-- Place SSL certificate at `~/.ssl/certs/zscaler.crt` before running
-- Certificate setup runs automatically
-
-**Need to change configuration?**
-- Edit `.devcontainer/devcontainer.json` before first container build
-- Or run `./create.sh .` again (backs up existing config)
-
-## 📚 Documentation
-
-- `CLAUDE.md` - Detailed architecture and configuration
-- `.devcontainer/docs/` in your project - Setup guides
-- `devcontainer-config.example.json` - Config file example
-
-## ⚡ Help
-
-```bash
-./create.sh --help
-```
-
-Shows all options and examples.
-
----
-
-**Simple. Clean. Ready for Claude Code development.**
+<!-- AI:start:license -->
+<!-- License not detected — add a LICENSE file to this repo. -->
+<!-- AI:end:license -->
